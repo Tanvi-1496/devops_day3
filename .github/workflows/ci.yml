@@ -14,3 +14,5 @@ jobs:
     - name: Run tests
       run:  pytest 
     
+    - name: Run Pylint
+      run: pylint calculator.py test_calculator.py
